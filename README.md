@@ -1,5 +1,7 @@
 # Keyfolio
 
+[Buka katalog](https://keyfolio-ivory.vercel.app/) · [Lihat animasi mouse](https://keyfolio-ivory.vercel.app/#/noir/s1/design)
+
 Katalog keyboard dan mouse interaktif oleh Ardiansyah. Seluruh gambar, font, audio, model 3D, dan kode tersimpan di dalam HTML. Tautan afiliasi Shopee memerlukan internet.
 
 ## Menjalankan proyek
